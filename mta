@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minato Tasarım Atölyesi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="logo.png" alt="logo">
+        <h1>Minato Tasarım Atölyesi</h1>
+    </div>
+
+    <nav>
+        <a href="#">Ana Sayfa</a>
+        <a href="#model">3D Model</a>
+        <a href="#scan">Tarama</a>
+        <a href="#shop">Satış</a>
+        <a href="#categories">Kategoriler</a>
+        <a href="#custom">Özel Sipariş</a>
+        <a href="#auth">Giriş</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>3D Modelleme • Tarama • Baskı</h2>
+    <p>Fikirlerini gerçeğe dönüştür</p>
+</section>
+
+<section class="services">
+
+    <div class="card" id="model">
+        <h3>3D Modelleme</h3>
+        <p>Profesyonel model tasarımı</p>
+    </div>
+
+    <div class="card" id="scan">
+        <h3>3D Tarama</h3>
+        <p>Gerçek nesneleri dijitale çevir</p>
+    </div>
+
+    <div class="card" id="shop">
+        <h3>3D Baskı & Satış</h3>
+        <p>Hazır veya özel üretim</p>
+    </div>
+
+</section>
+
+<section id="categories" class="section">
+    <h2>Kategoriler</h2>
+    <ul>
+        <li>Figürler</li>
+        <li>Mekanik Parçalar</li>
+        <li>Sanat & Tasarım</li>
+        <li>Prototip</li>
+    </ul>
+</section>
+
+<section id="custom" class="section">
+    <h2>Özel Sipariş</h2>
+    <form>
+        <input type="text" placeholder="Adınız">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Sipariş detayları"></textarea>
+        <button>Gönder</button>
+    </form>
+</section>
+
+<section id="auth" class="section">
+    <h2>Giriş / Kayıt</h2>
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Şifre">
+    <button>Giriş Yap</button>
+</section>
+
+<footer>
+    <p>© 2026 Minato Tasarım Atölyesi</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
